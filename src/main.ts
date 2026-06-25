@@ -18,7 +18,7 @@ const config: Phaser.Types.Core.GameConfig = {
   scene: [BootScene, MenuScene, WorldMapScene, BuildScene, BattleScene],
   physics: {
     default: 'arcade',
-    arcade: { gravity: { y: 0 }, debug: false },
+    arcade: { gravity: { x: 0, y: 0 }, debug: false },
   },
   render: { pixelArt: false, antialias: true },
 }

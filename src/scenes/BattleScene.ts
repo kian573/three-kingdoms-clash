@@ -209,8 +209,11 @@ export class BattleScene extends Phaser.Scene {
     }
 
     // 受伤闪红
-    troop.getAt(0)?.setTint(0xff0000)
-    this.time.delayedCall(100, () => troop.getAt(0)?.clearTint())
+    const sprite = troop.getAt(0) as Phaser.GameObjects.Image | undefined
+    if (sprite) {
+      sprite.setTint(0xff0000)
+      this.time.delayedCall(100, () => sprite.clearTint())
+    }
 
     if (newHp <= 0) {
       this.killTroop(troop)

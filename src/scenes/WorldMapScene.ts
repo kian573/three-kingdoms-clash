@@ -88,7 +88,7 @@ export class WorldMapScene extends Phaser.Scene {
     }).setOrigin(0, 0.5)
 
     // 更新回调
-    this.state.onUpdate(() => {
+    this.state.on('update', () => {
       this.goldText.setText(`${this.state.gold}`)
       this.foodText.setText(`${this.state.food}`)
     })
@@ -128,7 +128,7 @@ export class WorldMapScene extends Phaser.Scene {
     const colors = { idle: 0x555555, occupied: 0xd4a017, locked: 0x333333 }
     const size = 52 + node.level * 6
 
-    const circle = this.add.circle(node.x, node.y, size / 2, colors[node.state], !!(node.state === 'locked'))
+    const circle = this.add.circle(node.x, node.y, size / 2, colors[node.state], node.state === 'locked' ? 0.3 : 1)
       .setStrokeStyle(node.state === 'locked' ? 1 : 2, 0xd4a017, node.state === 'locked' ? 0.2 : 0.6)
       .setInteractive({ useHandCursor: node.state !== 'locked' })
 

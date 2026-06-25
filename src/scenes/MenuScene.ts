@@ -4,7 +4,7 @@ import Phaser from 'phaser'
  * MenuScene — 主菜单
  * Fun hypothesis: 玩家第一眼看到"三国风云"四个字和势力选择，3秒内想点进去
  */
-export class MenuScene extends Phaser.Scenes.Scene {
+export class MenuScene extends Phaser.Scene {
   private faction!: number
 
   constructor() {
