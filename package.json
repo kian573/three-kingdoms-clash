@@ -1,0 +1,23 @@
+{
+  "name": "three-kingdoms-clash",
+  "version": "0.1.0",
+  "description": "三国版部落冲突 - COC-like策略塔防游戏（H5+手机）",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "game",
+    "coc",
+    "three-kingdoms",
+    "strategy"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "phaser": "^4.2.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.1.0"
+  }
+}
